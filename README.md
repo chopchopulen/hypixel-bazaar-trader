@@ -47,8 +47,8 @@ Fetch all items → Pre-filter → Fetch histories → Full analysis → Portfol
 
 | | Normal | Whale |
 |---|---|---|
-| Trigger | default | coin spread ≥ `--whale-margin` (default 1M) |
-| Volume required | ≥ `--min-weekly-volume` (default 10,000) | ≥ `--whale-min-volume` (default 50) |
+| Trigger | default | coin spread ≥ `--whale-margin` (default 7M) |
+| Volume required | ≥ `--min-weekly-volume` (default 40,000) | ≥ `--whale-min-volume` (default 50) |
 | Margin required | ≥ `--min-margin-pct` % (default 10%) | any positive |
 | Example | Sugar Cane, Enchanted Iron | Chimera I, Soul Eater V |
 | Flag in output | — | 🐳 |
@@ -109,9 +109,9 @@ python3 weekly_optimizer.py --show-skipped
 | `--slots` | 48 | Total order slots (buy + sell combined) |
 | `--cycle-days` | 5 | Days between check-ins |
 | `--min-price` | 400 | Minimum item price |
-| `--min-weekly-volume` | 10,000 | Minimum weekly buy volume (normal items) |
+| `--min-weekly-volume` | 40,000 | Minimum weekly buy volume (normal items) |
 | `--min-margin-pct` | 10.0 | Minimum net margin % after tax (normal items) |
-| `--whale-margin` | 1,000,000 | Coin spread threshold to classify as whale item |
+| `--whale-margin` | 6,700,000 | Coin spread threshold to classify as whale item |
 | `--whale-min-volume` | 50 | Minimum weekly volume for whale items |
 | `--buy-percentile` | 15 | Buy order target percentile of price history |
 | `--sell-percentile` | 85 | Sell order target percentile of price history |
